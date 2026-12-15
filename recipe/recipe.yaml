@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cvat-sdk
-  version: "2.85.0"
+  version: "2.86.0"
 
 recipe:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/cvat_sdk-${{ version }}.tar.gz
-  sha256: 5bc5716d175f52390d914c0c519f21073372b9165471722a6a5412c4a5d147c9
+  sha256: c1bec8a97377f74fb7250bdc40920f85f3dc118c41f4ea6e8215612701a67fe9
 
 build:
   number: 0
